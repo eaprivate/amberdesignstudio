@@ -121,7 +121,7 @@
         <header>
             <div class="studio-name">Privacy Policy for Amber Design Studio</div>
             <h1>Amber Design Studio</h1>
-            <p class="effective-date">Effective Date: December 9, 2026</p>
+            <p class="effective-date">Effective Date: October 15, 2026</p>
         </header>
 
         <section>
@@ -221,10 +221,11 @@
                 <li><strong>How Location is Used:</strong> Location coordinates or map links are saved locally alongside the captured media and attached to your alert emails if email alerts are active. Your location data is never sent to Amber Design Studio servers or shared with third parties.</li>
             </ul>
 
-            <h3>C. Email Alerts (Gmail Send-Only Integration)</h3>
+            <h3>C. Email Notifications &amp; Google Drive Uploads (Google Auth Platform API)</h3>
             <ul>
-                <li><strong>Direct Sending Without Relay Servers:</strong> When you enable email alerts, GotYou uses Google Sign-In with <strong>send-only</strong> Gmail permission (<code>gmail.send</code>) to transmit security alerts directly from your own Gmail account to your chosen recipient address. This ensures your photos and location never pass through third-party relay servers.</li>
-                <li><strong>Limited Scope &amp; Revocation:</strong> GotYou cannot read, modify, or delete your existing emails or access your contacts. You can revoke GotYou's Gmail permission at any time through your Google Account security settings (<a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>).</li>
+                <li><strong>No Credentials Collected:</strong> When you enable email notifications or uploading to Google Drive, GotYou <strong>does not collect, store, or see any of your account credentials</strong> (such as your Google password). Authentication and authorization operate directly through the <strong>Google Auth Platform API</strong>.</li>
+                <li><strong>Nothing Sent to Us or Third-Party Apps:</strong> None of your credentials, authorization data, or captured alerts/uploads are sent to Amber Design Studio servers or to any third-party app. Email notifications are sent directly from your authorized Google account to your chosen recipient address, and Google Drive uploads go directly to your own Google Drive account.</li>
+                <li><strong>Limited Scope &amp; Revocation:</strong> GotYou only requests the specific permissions needed for email notifications and Google Drive uploads, and cannot read, modify, or delete unrelated emails or access your contacts. You can revoke GotYou's access at any time through your Google Account security settings (<a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>).</li>
             </ul>
 
             <h3>D. Analytics, Crash Reporting, and Ads in GotYou</h3>
