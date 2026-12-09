@@ -214,15 +214,15 @@
 
             <h3>A. Camera and Microphone Access (No Biometric Processing)</h3>
             <ul>
-                <li><strong>How Data is Captured:</strong> GotYou uses your device's camera to capture photos—and, if you explicitly enable video recording, the camera and microphone to record video with audio—only when a failed unlock attempt reaches your configured threshold or when another enabled security trigger occurs.</li>
-                <li><strong>No Facial Recognition or Biometric Data:</strong> Although captured photos or videos may incidentally show a person in front of the camera, GotYou <strong>does not perform facial recognition, create biometric templates, or analyze facial features</strong>. Media is stored strictly as standard photo/video files for your own visual review.</li>
-                <li><strong>Local Storage &amp; Zero Server Uploads:</strong> All captured photos and videos are stored locally on your device unless you configure email alerts or personal cloud backup (such as Google Drive). Amber Design Studio does not upload, view, store, or share your captured media on our servers or with any third parties.</li>
+                <li><strong>How Data is Captured:</strong> Depending on the features you enable, GotYou uses your device's front camera to capture photos (on wrong PIN/pattern attempts or locked face-down movement/pickup triggers), uses your device's microphone to record standalone surrounding audio on wrong unlock attempts, and/or uses both the camera and microphone to record video with audio when a security trigger occurs.</li>
+                <li><strong>No Facial Recognition or Biometric Data:</strong> Although captured photos or videos may incidentally show a person in front of the camera, GotYou <strong>does not perform facial recognition, create biometric templates, or analyze facial features</strong>. Media is stored strictly as standard photo, video, or audio files for your own review.</li>
+                <li><strong>Local Storage &amp; Zero Server Uploads:</strong> All captured photos, videos, and audio recordings are stored locally on your device unless you configure email notifications or personal Google Drive auto-upload. Amber Design Studio does not upload, view, store, or share your captured media on our servers or with any third parties.</li>
             </ul>
 
-            <h3>B. Background Location Data</h3>
+            <h3>B. Background Location &amp; Street Address Lookup</h3>
             <ul>
-                <li><strong>When Location is Accessed:</strong> If you enable location tracking inside GotYou's settings, the app accesses your device's location (including in the background) strictly at the moment a security capture is triggered.</li>
-                <li><strong>How Location is Used:</strong> Location coordinates or map links are saved locally alongside the captured media and attached to your alert emails if email alerts are active. Your location data is never sent to Amber Design Studio servers or shared with third parties.</li>
+                <li><strong>When Location is Accessed:</strong> If you enable <strong>GPS Location &amp; Address</strong> inside GotYou's settings, the app accesses your device's location (including in the background) strictly at the moment a security capture is triggered.</li>
+                <li><strong>Coordinates &amp; Street Address Conversion:</strong> GotYou may convert raw GPS coordinates into a human-readable street address using Android's built-in Geocoder / Google location services. Coordinates, map links, and street addresses are saved locally alongside the captured media and attached to your alert emails if email notifications are active. Your location data is never sent to Amber Design Studio servers or shared with third parties.</li>
             </ul>
 
             <h3>C. Email Notifications &amp; Google Drive Uploads (Google Auth Platform API)</h3>
@@ -234,12 +234,12 @@
 
             <h3>D. Analytics, Crash Reporting, and Ads in GotYou</h3>
             <ul>
-                <li><strong>Diagnostics:</strong> GotYou may use <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> to collect anonymized usage events (such as screens viewed, alert triggers, or Pro upgrades), crash logs, device model, OS/app version, approximate region, and a random app-instance ID to improve app stability. Captured photos, videos, precise location coordinates, and your email address are <strong>never</strong> included in analytics or crash reports. You can opt out of analytics and crash reporting in GotYou's in-app settings.</li>
-                <li><strong>Advertising:</strong> The free version of GotYou displays ads via <strong>Google AdMob</strong> (with consent managed via the Google UMP SDK where required). Captured photos, videos, location data, and email addresses are never shared with AdMob. Purchasing the Pro upgrade removes all ads.</li>
+                <li><strong>Diagnostics:</strong> GotYou may use <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> to collect anonymized usage events (such as screens viewed, alert triggers, or Pro upgrades), crash logs, device model, OS/app version, approximate region, and a random app-instance ID to improve app stability. Captured photos, videos, audio, precise location coordinates, and your email address are <strong>never</strong> included in analytics or crash reports. You can opt out of analytics and crash reporting in GotYou's in-app settings.</li>
+                <li><strong>Advertising:</strong> The free version of GotYou displays ads via <strong>Google AdMob</strong> (with consent managed via the Google UMP SDK where required). Captured photos, videos, audio, location data, and email addresses are never shared with AdMob. Purchasing the Pro upgrade removes all ads.</li>
             </ul>
 
             <h3>E. Device Administrator &amp; Special System Permissions</h3>
-            <p>To monitor failed unlock attempts and operate reliably in the background, GotYou requires sensitive Android permissions (such as Device Administrator, Camera, Microphone, Location, and Background Execution). These permissions are used exclusively for the app's anti-theft features and can be revoked at any time in your Android system settings (note that Device Administrator must be deactivated before uninstalling the app).</p>
+            <p>To monitor failed unlock attempts, detect phone pickup movement, and operate reliably in the background, GotYou requires sensitive Android permissions (such as Device Administrator, Camera, Microphone, Location, Motion/Sensors, and Foreground Service with an ongoing notification). These permissions are used exclusively for the app's anti-theft features and can be revoked at any time in your Android system settings (note that Device Administrator must be deactivated before uninstalling the app).</p>
 
             <h3>F. Device Access &amp; Security Event Logs</h3>
             <p>To power its anti-theft detection, GotYou monitors device access patterns locally on your device—such as failed screen unlock attempts, event timestamps, device motion/handling triggers (if enabled), and security alert logs. This event information remains stored locally on your device and is never transmitted to Amber Design Studio.</p>
@@ -248,7 +248,7 @@
             <p>GotYou never reads, scans, or accesses your personal photo gallery, documents, messages, or data from other applications on your device. Camera, microphone, and storage access are strictly restricted to security captures created by GotYou itself.</p>
 
             <h3>H. Data Retention &amp; Your Deletion Controls</h3>
-            <p>Amber Design Studio does not retain copies of your captures or event logs on any server. Your captured photos, videos, location tags, and event logs remain solely on your device until you choose to delete them—either by deleting individual entries in GotYou's in-app gallery, using the in-app delete-all option, or uninstalling the application (which removes all locally stored app data).</p>
+            <p>Amber Design Studio does not retain copies of your captures or event logs on any server. Your captured photos, videos, audio recordings, location tags, and event logs remain solely on your device until you choose to delete them—either by deleting individual entries in GotYou's in-app gallery, using the in-app delete-all option, or uninstalling the application (which removes all locally stored app data).</p>
         </section>
 
         <section class="contact-box">
