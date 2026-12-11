@@ -7,10 +7,13 @@
     <style>
         :root {
             --primary: #d97706; /* Amber color */
+            --primary-dark: #b45309;
             --text-dark: #1f2937;
             --text-muted: #4b5563;
             --bg-light: #fffbeb;
+            --bg-card: #fffdf7;
             --border-color: #f3f4f6;
+            --card-border: #fde68a;
         }
 
         body {
@@ -68,6 +71,13 @@
             margin-bottom: 10px;
         }
 
+        h4 {
+            color: var(--text-dark);
+            font-size: 1.05rem;
+            margin-top: 18px;
+            margin-bottom: 6px;
+        }
+
         p, li {
             color: var(--text-muted);
             font-size: 1.05rem;
@@ -80,6 +90,84 @@
 
         li {
             margin-bottom: 8px;
+        }
+
+        /* Section 9 Stacked Card Structure */
+        .gotyou-cards {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .gotyou-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--card-border);
+            border-left: 4px solid var(--primary);
+            border-radius: 8px;
+            padding: 20px 24px;
+        }
+
+        .gotyou-card-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .gotyou-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 30px;
+            height: 30px;
+            border-radius: 7px;
+            background-color: var(--bg-light);
+            border: 1px solid var(--card-border);
+            color: var(--primary);
+            flex-shrink: 0;
+        }
+
+        .gotyou-badge svg {
+            width: 16px;
+            height: 16px;
+            stroke: currentColor;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            fill: none;
+        }
+
+        .gotyou-card-title {
+            margin: 0;
+            color: var(--text-dark);
+            font-size: 1.15rem;
+            font-weight: 600;
+        }
+
+        .gotyou-card p {
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 1rem;
+        }
+
+        .gotyou-card p:last-child,
+        .gotyou-card ul:last-child {
+            margin-bottom: 0;
+        }
+
+        .gotyou-card ul {
+            margin-top: 6px;
+            margin-bottom: 0;
+        }
+
+        .gotyou-card li {
+            font-size: 1rem;
+            margin-bottom: 6px;
+        }
+
+        .gotyou-card li:last-child {
+            margin-bottom: 0;
         }
 
         .contact-box {
@@ -212,43 +300,133 @@
             <h2>9. Special Provisions for GotYou (Anti-Theft &amp; Security App)</h2>
             <p>In addition to the general terms above, the following data handling practices apply specifically to our security application, <strong>GotYou</strong>:</p>
 
-            <h3>A. Camera and Microphone Access (No Biometric Processing)</h3>
-            <ul>
-                <li><strong>How Data is Captured:</strong> Depending on the features you enable, GotYou uses your device's front camera to capture photos (on wrong PIN/pattern attempts or locked face-down movement/pickup triggers), uses your device's microphone to record standalone surrounding audio on wrong unlock attempts, and/or uses both the camera and microphone to record video with audio when a security trigger occurs.</li>
-                <li><strong>No Facial Recognition or Biometric Data:</strong> Although captured photos or videos may incidentally show a person in front of the camera, GotYou <strong>does not perform facial recognition, create biometric templates, or analyze facial features</strong>. Media is stored strictly as standard photo, video, or audio files for your own review.</li>
-                <li><strong>Local Storage &amp; Zero Server Uploads:</strong> All captured photos, videos, and audio recordings are stored locally on your device unless you configure email notifications or personal Google Drive auto-upload. Amber Design Studio does not upload, view, store, or share your captured media on our servers or with any third parties.</li>
-            </ul>
+            <div class="gotyou-cards">
+                <!-- Card A: Camera & Microphone -->
+                <div class="gotyou-card">
+                    <div class="gotyou-card-header">
+                        <span class="gotyou-badge" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                                <circle cx="12" cy="13" r="3"/>
+                            </svg>
+                        </span>
+                        <h3 class="gotyou-card-title">Camera and Microphone Access (No Biometric Processing)</h3>
+                    </div>
+                    <ul>
+                        <li><strong>How Data is Captured:</strong> Depending on the features you enable, GotYou uses your device's front camera to capture photos (on wrong PIN/pattern attempts or locked face-down movement/pickup triggers), uses your device's microphone to record standalone surrounding audio on wrong unlock attempts, and/or uses both the camera and microphone to record video with audio when a security trigger occurs.</li>
+                        <li><strong>No Facial Recognition or Biometric Data:</strong> Although captured photos or videos may incidentally show a person in front of the camera, GotYou <strong>does not perform facial recognition, create biometric templates, or analyze facial features</strong>. Media is stored strictly as standard photo, video, or audio files for your own review.</li>
+                        <li><strong>Local Storage &amp; Zero Server Uploads:</strong> All captured photos, videos, and audio recordings are stored locally on your device unless you configure email notifications or personal Google Drive auto-upload. Amber Design Studio does not upload, view, store, or share your captured media on our servers or with any third parties.</li>
+                    </ul>
+                </div>
 
-            <h3>B. Background Location &amp; Street Address Lookup</h3>
-            <ul>
-                <li><strong>When Location is Accessed:</strong> If you enable <strong>GPS Location &amp; Address</strong> inside GotYou's settings, the app accesses your device's location (including in the background) strictly at the moment a security capture is triggered.</li>
-                <li><strong>Coordinates &amp; Street Address Conversion:</strong> GotYou may convert raw GPS coordinates into a human-readable street address using Android's built-in Geocoder / Google location services. Coordinates, map links, and street addresses are saved locally alongside the captured media and attached to your alert emails if email notifications are active. Your location data is never sent to Amber Design Studio servers or shared with third parties.</li>
-            </ul>
+                <!-- Card B: Location -->
+                <div class="gotyou-card">
+                    <div class="gotyou-card-header">
+                        <span class="gotyou-badge" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </span>
+                        <h3 class="gotyou-card-title">Background Location &amp; Street Address Lookup</h3>
+                    </div>
+                    <ul>
+                        <li><strong>When Location is Accessed:</strong> If you enable <strong>GPS Location &amp; Address</strong> inside GotYou's settings, the app accesses your device's location (including in the background) strictly at the moment a security capture is triggered.</li>
+                        <li><strong>Coordinates &amp; Street Address Conversion:</strong> GotYou may convert raw GPS coordinates into a human-readable street address using Android's built-in Geocoder / Google location services. Coordinates, map links, and street addresses are saved locally alongside the captured media and attached to your alert emails if email notifications are active. Your location data is never sent to Amber Design Studio servers or shared with third parties.</li>
+                    </ul>
+                </div>
 
-            <h3>C. Email Notifications &amp; Google Drive Uploads (Google Auth Platform API)</h3>
-            <ul>
-                <li><strong>No Credentials Collected:</strong> When you enable email notifications or uploading to Google Drive, GotYou <strong>does not collect, store, or see any of your account credentials</strong> (such as your Google password). Authentication and authorization operate directly through the <strong>Google Auth Platform API</strong>.</li>
-                <li><strong>Nothing Sent to Us or Third-Party Apps:</strong> None of your credentials, authorization data, or captured alerts/uploads are sent to Amber Design Studio servers or to any third-party app. Email notifications are sent directly from your authorized Google account to your chosen recipient address, and Google Drive uploads go directly to your own Google Drive account.</li>
-                <li><strong>Limited Scope &amp; Revocation:</strong> GotYou only requests the specific permissions needed for email notifications and Google Drive uploads, and cannot read, modify, or delete unrelated emails or access your contacts. You can revoke GotYou's access at any time through your Google Account security settings (<a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>).</li>
-            </ul>
+                <!-- Card C: Email & Drive -->
+                <div class="gotyou-card">
+                    <div class="gotyou-card-header">
+                        <span class="gotyou-badge" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                            </svg>
+                        </span>
+                        <h3 class="gotyou-card-title">Email Notifications &amp; Google Drive Uploads (Google Auth Platform API)</h3>
+                    </div>
+                    <ul>
+                        <li><strong>No Credentials Collected:</strong> When you enable email notifications or uploading to Google Drive, GotYou <strong>does not collect, store, or see any of your account credentials</strong> (such as your Google password). Authentication and authorization operate directly through the <strong>Google Auth Platform API</strong>.</li>
+                        <li><strong>Nothing Sent to Us or Third-Party Apps:</strong> None of your credentials, authorization data, or captured alerts/uploads are sent to Amber Design Studio servers or to any third-party app. Email notifications are sent directly from your authorized Google account to your chosen recipient address, and Google Drive uploads go directly to your own Google Drive account.</li>
+                        <li><strong>Limited Scope &amp; Revocation:</strong> GotYou only requests the specific permissions needed for email notifications and Google Drive uploads, and cannot read, modify, or delete unrelated emails or access your contacts. You can revoke GotYou's access at any time through your Google Account security settings (<a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>).</li>
+                    </ul>
+                </div>
 
-            <h3>D. Analytics, Crash Reporting, and Ads in GotYou</h3>
-            <ul>
-                <li><strong>Diagnostics:</strong> GotYou may use <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> to collect anonymized usage events (such as screens viewed, alert triggers, or Pro upgrades), crash logs, device model, OS/app version, approximate region, and a random app-instance ID to improve app stability. Captured photos, videos, audio, precise location coordinates, and your email address are <strong>never</strong> included in analytics or crash reports. You can opt out of analytics and crash reporting in GotYou's in-app settings.</li>
-                <li><strong>Advertising:</strong> The free version of GotYou displays ads via <strong>Google AdMob</strong> (with consent managed via the Google UMP SDK where required). Captured photos, videos, audio, location data, and email addresses are never shared with AdMob. Purchasing the Pro upgrade removes all ads.</li>
-            </ul>
+                <!-- Card D: Analytics & Ads -->
+                <div class="gotyou-card">
+                    <div class="gotyou-card-header">
+                        <span class="gotyou-badge" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <line x1="18" x2="18" y1="20" y2="10"/>
+                                <line x1="12" x2="12" y1="20" y2="4"/>
+                                <line x1="6" x2="6" y1="20" y2="14"/>
+                            </svg>
+                        </span>
+                        <h3 class="gotyou-card-title">Analytics, Crash Reporting, and Ads in GotYou</h3>
+                    </div>
+                    <ul>
+                        <li><strong>Diagnostics:</strong> GotYou may use <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> to collect anonymized usage events (such as screens viewed, alert triggers, or Pro upgrades), crash logs, device model, OS/app version, approximate region, and a random app-instance ID to improve app stability. Captured photos, videos, audio, precise location coordinates, and your email address are <strong>never</strong> included in analytics or crash reports. You can opt out of analytics and crash reporting in GotYou's in-app settings.</li>
+                        <li><strong>Advertising:</strong> The free version of GotYou displays ads via <strong>Google AdMob</strong> (with consent managed via the Google UMP SDK where required). Captured photos, videos, audio, location data, and email addresses are never shared with AdMob. Purchasing the Pro upgrade removes all ads.</li>
+                    </ul>
+                </div>
 
-            <h3>E. Device Administrator &amp; Special System Permissions</h3>
-            <p>To monitor failed unlock attempts, detect phone pickup movement, and operate reliably in the background, GotYou requires sensitive Android permissions (such as Device Administrator, Camera, Microphone, Location, Motion/Sensors, and Foreground Service with an ongoing notification). These permissions are used exclusively for the app's anti-theft features and can be revoked at any time in your Android system settings (note that Device Administrator must be deactivated before uninstalling the app).</p>
+                <!-- Card E: Device Admin & Permissions -->
+                <div class="gotyou-card">
+                    <div class="gotyou-card-header">
+                        <span class="gotyou-badge" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                        </span>
+                        <h3 class="gotyou-card-title">Device Administrator &amp; Special System Permissions</h3>
+                    </div>
+                    <p>To monitor failed unlock attempts, detect phone pickup movement, and operate reliably in the background, GotYou requires sensitive Android permissions (such as Device Administrator, Camera, Microphone, Location, Motion/Sensors, and Foreground Service with an ongoing notification). These permissions are used exclusively for the app's anti-theft features and can be revoked at any time in your Android system settings (note that Device Administrator must be deactivated before uninstalling the app).</p>
+                </div>
 
-            <h3>F. Device Access &amp; Security Event Logs</h3>
-            <p>To power its anti-theft detection, GotYou monitors device access patterns locally on your device—such as failed screen unlock attempts, event timestamps, device motion/handling triggers (if enabled), and security alert logs. This event information remains stored locally on your device and is never transmitted to Amber Design Studio.</p>
+                <!-- Card F: Security Event Logs -->
+                <div class="gotyou-card">
+                    <div class="gotyou-card-header">
+                        <span class="gotyou-badge" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                            </svg>
+                        </span>
+                        <h3 class="gotyou-card-title">Device Access &amp; Security Event Logs</h3>
+                    </div>
+                    <p>To power its anti-theft detection, GotYou monitors device access patterns locally on your device—such as failed screen unlock attempts, event timestamps, device motion/handling triggers (if enabled), and security alert logs. This event information remains stored locally on your device and is never transmitted to Amber Design Studio.</p>
+                </div>
 
-            <h3>G. No Access to Your Personal Files or Other Apps</h3>
-            <p>GotYou never reads, scans, or accesses your personal photo gallery, documents, messages, or data from other applications on your device. Camera, microphone, and storage access are strictly restricted to security captures created by GotYou itself.</p>
+                <!-- Card G: No Access to Personal Files -->
+                <div class="gotyou-card">
+                    <div class="gotyou-card-header">
+                        <span class="gotyou-badge" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                            </svg>
+                        </span>
+                        <h3 class="gotyou-card-title">No Access to Your Personal Files or Other Apps</h3>
+                    </div>
+                    <p>GotYou never reads, scans, or accesses your personal photo gallery, documents, messages, or data from other applications on your device. Camera, microphone, and storage access are strictly restricted to security captures created by GotYou itself.</p>
+                </div>
 
-            <h3>H. Data Retention &amp; Your Deletion Controls</h3>
-            <p>Amber Design Studio does not retain copies of your captures or event logs on any server. Your captured photos, videos, audio recordings, location tags, and event logs remain solely on your device until you choose to delete them—either by deleting individual entries in GotYou's in-app gallery, using the in-app delete-all option, or uninstalling the application (which removes all locally stored app data).</p>
+                <!-- Card H: Data Retention & Deletion -->
+                <div class="gotyou-card">
+                    <div class="gotyou-card-header">
+                        <span class="gotyou-badge" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M3 6h18"/>
+                                <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/>
+                                <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/>
+                            </svg>
+                        </span>
+                        <h3 class="gotyou-card-title">Data Retention &amp; Your Deletion Controls</h3>
+                    </div>
+                    <p>Amber Design Studio does not retain copies of your captures or event logs on any server. Your captured photos, videos, audio recordings, location tags, and event logs remain solely on your device until you choose to delete them—either by deleting individual entries in GotYou's in-app gallery, using the in-app delete-all option, or uninstalling the application (which removes all locally stored app data).</p>
+                </div>
+            </div>
         </section>
 
         <section class="contact-box">
