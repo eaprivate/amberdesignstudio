@@ -1,445 +1,362 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy | Amber Design Studio</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- FontAwesome for UI icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
     <style>
-        :root {
-            --primary: #d97706; /* Amber color */
-            --primary-dark: #b45309;
-            --text-dark: #1f2937;
-            --text-muted: #4b5563;
-            --bg-light: #fffbeb;
-            --bg-card: #fffdf7;
-            --border-color: #f3f4f6;
-            --card-border: #fde68a;
-        }
-
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            color: var(--text-dark);
-            background-color: #ffffff;
-            margin: 0;
-            padding: 0;
+            font-family: 'Inter', sans-serif;
         }
-
-        .container {
-            max-width: 800px;
-            margin: 40px auto;
-            padding: 0 20px;
+        ::-webkit-scrollbar {
+            width: 8px;
         }
-
-        header {
-            border-bottom: 2px solid var(--border-color);
-            padding-bottom: 20px;
-            margin-bottom: 30px;
+        ::-webkit-scrollbar-track {
+            background: #18181b;
         }
-
-        h1 {
-            color: var(--text-dark);
-            font-size: 2.2rem;
-            margin-bottom: 8px;
-        }
-
-        .studio-name {
-            font-weight: bold;
-            color: var(--primary);
-            font-size: 1.2rem;
-            margin-bottom: 4px;
-        }
-
-        .effective-date {
-            color: var(--text-muted);
-            font-style: italic;
-            font-size: 0.95rem;
-        }
-
-        h2 {
-            color: var(--primary);
-            font-size: 1.5rem;
-            margin-top: 40px;
-            border-bottom: 1px solid var(--border-color);
-            padding-bottom: 8px;
-        }
-
-        h3 {
-            color: var(--text-dark);
-            font-size: 1.15rem;
-            margin-top: 25px;
-            margin-bottom: 10px;
-        }
-
-        h4 {
-            color: var(--text-dark);
-            font-size: 1.05rem;
-            margin-top: 18px;
-            margin-bottom: 6px;
-        }
-
-        p, li {
-            color: var(--text-muted);
-            font-size: 1.05rem;
-        }
-
-        ul {
-            padding-left: 20px;
-            margin-bottom: 20px;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        /* Section 8 Stacked Card Structure */
-        .gotyou-cards {
-            display: flex;
-            flex-direction: column;
-            gap: 16px;
-            margin-top: 20px;
-        }
-
-        .gotyou-card {
-            background-color: var(--bg-card);
-            border: 1px solid var(--card-border);
-            border-left: 4px solid var(--primary);
-            border-radius: 8px;
-            padding: 20px 24px;
-        }
-
-        .gotyou-card-header {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 12px;
-        }
-
-        .gotyou-badge {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 30px;
-            height: 30px;
-            border-radius: 7px;
-            background-color: var(--bg-light);
-            border: 1px solid var(--card-border);
-            color: var(--primary);
-            flex-shrink: 0;
-        }
-
-        .gotyou-badge svg {
-            width: 16px;
-            height: 16px;
-            stroke: currentColor;
-            stroke-width: 2;
-            stroke-linecap: round;
-            stroke-linejoin: round;
-            fill: none;
-        }
-
-        .gotyou-card-title {
-            margin: 0;
-            color: var(--text-dark);
-            font-size: 1.15rem;
-            font-weight: 600;
-        }
-
-        .gotyou-card p {
-            margin-top: 0;
-            margin-bottom: 10px;
-            font-size: 1rem;
-        }
-
-        .gotyou-card p:last-child,
-        .gotyou-card ul:last-child {
-            margin-bottom: 0;
-        }
-
-        .gotyou-card ul {
-            margin-top: 6px;
-            margin-bottom: 0;
-        }
-
-        .gotyou-card li {
-            font-size: 1rem;
-            margin-bottom: 6px;
-        }
-
-        .gotyou-card li:last-child {
-            margin-bottom: 0;
-        }
-
-        .contact-box {
-            background-color: var(--bg-light);
-            border-left: 4px solid var(--primary);
-            padding: 20px;
+        ::-webkit-scrollbar-thumb {
+            background: #3f3f46;
             border-radius: 4px;
-            margin-top: 40px;
         }
-
-        .contact-box h2 {
-            margin-top: 0;
-            border-bottom: none;
-            padding-bottom: 0;
-        }
-
-        footer {
-            margin-top: 60px;
-            text-align: center;
-            font-size: 0.9rem;
-            color: var(--text-muted);
-            border-top: 1px solid var(--border-color);
-            padding-top: 20px;
-        }
-
-        a {
-            color: var(--primary);
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
+        ::-webkit-scrollbar-thumb:hover {
+            background: #52525b;
         }
     </style>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        darkBg: '#18181b',
+                        cardBg: '#27272a',
+                    }
+                }
+            }
+        }
+    </script>
 </head>
-<body>
+<body id="top" class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-indigo-500 selection:text-white">
 
-    <div class="container">
-        <header>
-            <div class="studio-name">Privacy Policy for Amber Design Studio</div>
-            <h1>Amber Design Studio</h1>
-            <p class="effective-date">Effective Date: December 9, 2026</p>
-        </header>
+    <!-- Header Placeholder -->
+    <div id="header-placeholder"></div>
 
-        <section>
-            <h2>1. Introduction</h2>
-            <p>This Privacy Policy describes how Amber Design Studio ("we," "us," or "our") handles user data across all applications and products we develop, including our Wear OS watch faces created with Watch Face Studio (e.g., "Legacy Classic Watch Face", "The Stellar Horizon Watch Face"), our Wear OS weather and air-quality companion applications, our security applications (e.g., "GotYou"), and our games (e.g., "Smash Blocks").</p>
-            <p>At Amber Design Studio, we deeply value our users' privacy. While we do not directly collect, store, or harvest your personal information on our own servers, some of our applications utilize trusted third-party SDKs, advertising networks (such as <strong>Google AdMob</strong>), cloud database services (such as <strong>Google Firebase</strong>), and payment processors to provide core functionalities, leaderboards, ads, and in-app purchases.</p>
-        </section>
+    <main class="pt-28 pb-24">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
 
-        <section>
-            <h2>2. Data Handling and Processing</h2>
-            
-            <h3>Personally Identifiable Information (PII)</h3>
-            <p>We do not directly collect or store names, email addresses, phone numbers, or any other information that could personally identify you on our own servers (see Section 8 for details on how GotYou handles user-configured alert emails locally via Google's Auth Platform API).</p>
-
-            <h3>Location, Health Complications, and Sensor Data</h3>
-            <p>Some of our Wear OS watch faces and companion applications access your device's approximate or precise location and sensor data (such as compass/gyroscope) to provide real-time weather updates, air quality/pollution indexes, or orientation metrics. This data is processed ephemerally (locally on your device), synced locally between your phone and Wear OS watch, or transmitted directly to trusted third-party weather/pollution APIs to fetch current conditions. We do not track, store, or share your location history on our own servers.</p>
-            <p>Where our Watch Face Studio watch faces display on-device fitness or wellness complications (such as step count or heart rate), that data is read strictly on-device from Wear OS system providers for display purposes only and is never collected, logged, or transmitted off your watch.</p>
-
-            <h3>Local Storage &amp; Game Leaderboards</h3>
-            <p>Settings, preferences, and offline game progress are stored locally on your device and are not transmitted to us, with the exception of high scores (and any optional player display name/initials you enter) achieved in <strong>Smash Blocks</strong>, which are transmitted to <strong>Google Firebase</strong> to display our global top 10 player leaderboards.</p>
-        </section>
-
-        <section>
-            <h2>3. Third-Party Services, Advertising, and In-App Purchases</h2>
-            <p>To support our development and provide robust app features, our applications may integrate third-party software development kits (SDKs), APIs, and services. These third parties may collect and process data in accordance with their own privacy policies.</p>
-
-            <h3>A. Third-Party Data SDKs, Weather APIs, and Firebase</h3>
-            <p>Our utility and Wear OS companion applications integrate external APIs/SDKs to retrieve live weather, air quality/pollution, and celestial data. Data sent to these providers is strictly limited to what is necessary to fulfill the data request (such as approximate localized coordinates) and is handled ephemerally.</p>
-            <p>Our games and apps may also use <strong>Google Firebase</strong> (such as Firebase Realtime Database / Firestore for Smash Blocks leaderboards, Firebase Analytics, and Firebase Crashlytics) to store leaderboard scores and diagnose app crashes using anonymous app-instance identifiers and device diagnostics.</p>
-
-            <h3>B. Advertising Networks and Consent (Google AdMob, UMP SDK &amp; Cookies)</h3>
-            <p>Some of our free applications and games (such as "Smash Blocks" and the free tier of "GotYou") display third-party advertisements via <strong>Google AdMob</strong>. These advertising partners explicitly collect and use device identifiers (such as the <strong>Advertising ID</strong>), <strong>cookies</strong>, and IP addresses to serve relevant ads, limit ad repetition, and measure ad performance.</p>
-            <p>In compliance with the <strong>GDPR and the Google EU User Consent Policy</strong>, our applications integrate the <strong>Google User Messaging Platform (UMP) SDK</strong> to obtain user consent in the European Economic Area (EEA) and other applicable regions regarding personalized advertising, cookies, and data usage. You can manage your ad personalization and consent choices within your Android device settings.</p>
-
-            <h3>C. In-App Purchases and Billing</h3>
-            <p>Our applications and games may offer digital content, ad-free upgrades, or Pro features via in-app purchases. All financial transactions are processed securely by the Google Play Store Billing system. Amber Design Studio does not collect, access, or store your credit card numbers, billing addresses, or financial data. Google provides us only with anonymous transaction confirmations and purchase tokens to unlock your digital assets.</p>
-
-            <p>Note on Third-Party Policies: We encourage you to review the privacy policies of our primary service providers:</p>
-            <ul>
-                <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play Services &amp; AdMob Privacy Policy</a></li>
-                <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google Firebase Privacy and Security</a></li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>4. Children's Privacy (18+ Age Restriction)</h2>
-            <p>Our apps and services are intended strictly for individuals who are <strong>18 years of age or older</strong>. Children (anyone under the age of 18) must not use or access our apps. We do not knowingly collect, solicit, or process personal information from anyone under 18. If you are a parent or guardian and believe a child under 18 has used our apps or provided information, please contact us immediately at <a href="mailto:curatedartworks@gmail.com">curatedartworks@gmail.com</a> so we can take appropriate action.</p>
-        </section>
-
-        <section>
-            <h2>5. Your Privacy Rights (GDPR &amp; CCPA)</h2>
-            <p>Users residing in the European Economic Area (EEA) or California have specific data rights, including the right to access, update, or request deletion of any data processed about them. Because we do not store personal user data on our own servers, most data processing is handled locally on your device or by third-party partners (such as Google AdMob and Firebase). You can reset or opt out of personalized advertising at any time via your Android device settings (<em>Settings &gt; Google &gt; Ads</em>). For further inquiries or leaderboard score removal requests, contact us at <a href="mailto:curatedartworks@gmail.com">curatedartworks@gmail.com</a>.</p>
-        </section>
-
-        <section>
-            <h2>6. Application Permissions</h2>
-            <p>Our applications only request permissions that are strictly necessary for their core functionalities (such as internet access for weather retrieval or approximate location access for local climate and pollution data). If an application requires a specific permission, it will request it transparently at runtime. You can revoke these permissions at any time via your device settings, though doing so may limit certain features.</p>
-            
-            <h3>Special Provisions for Users in the Republic of Korea</h3>
-            
-            <h4>Location-Based Services</h4>
-            <p>Our applications may provide location-based services (specifically, real-time weather, air quality, and environment updates) in accordance with the Act on the Protection and Use of Location Information.</p>
-
-            <h4>Data Processing</h4>
-            <p>We do not store or transmit your location history. Location data is accessed locally or sent ephemerally to third-party data providers to fetch real-time updates.</p>
-
-            <h4>Contact for Location Information &amp; Support</h4>
-            <p>For inquiries, consumer support, or complaints regarding our location-based services, users in South Korea may contact Amber Design Studio at: <a href="mailto:curatedartworks@gmail.com">curatedartworks@gmail.com</a>.</p>
-        </section>
-
-        <section>
-            <h2>7. Disclaimers and Limitation of Liability</h2>
-            <p>To the maximum extent permitted by applicable law, Amber Design Studio, its creators, and developers shall not be held liable for any direct, indirect, incidental, consequential, special, or exemplary damages, losses, or expenses arising out of or in connection with:</p>
-            <ul>
-                <li>The use, inability to use, or reliance on our applications, watch faces, or games.</li>
-                <li>Any temporary or permanent inaccuracies, disruptions, or failures in data provided by third-party APIs or SDKs (including weather, air quality/pollution, or compass data).</li>
-                <li>Any data processing practices, ad delivery errors, or service interruptions caused by third-party ad networks or payment processors.</li>
-            </ul>
-            <p>Our applications and all content/services provided through them are delivered on an "as-is" and "as-available" basis, without warranties of any kind, either express or implied.</p>
-        </section>
-
-        <section id="gotyou-privacy">
-            <h2>8. Special Provisions for GotYou (Anti-Theft &amp; Security App)</h2>
-            <p>In addition to the general terms above, the following data handling practices apply specifically to our security application, <strong>GotYou</strong>:</p>
-
-            <div class="gotyou-cards">
-                <!-- Card A: Camera & Microphone -->
-                <div class="gotyou-card">
-                    <div class="gotyou-card-header">
-                        <span class="gotyou-badge" aria-hidden="true">
-                            <svg viewBox="0 0 24 24">
-                                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
-                                <circle cx="12" cy="13" r="3"/>
-                            </svg>
-                        </span>
-                        <h3 class="gotyou-card-title">Camera and Microphone Access (No Biometric Processing)</h3>
-                    </div>
-                    <ul>
-                        <li><strong>How Data is Captured:</strong> Depending on the features you enable, GotYou uses your device's front camera to capture photos (on wrong PIN/pattern attempts or locked face-down movement/pickup triggers), uses your device's microphone to record standalone surrounding audio on wrong unlock attempts, and/or uses both the camera and microphone to record video with audio when a security trigger occurs.</li>
-                        <li><strong>No Facial Recognition or Biometric Data:</strong> Although captured photos or videos may incidentally show a person in front of the camera, GotYou <strong>does not perform facial recognition, create biometric templates, or analyze facial features</strong>. Media is stored strictly as standard photo, video, or audio files for your own review.</li>
-                        <li><strong>Local Storage &amp; Zero Server Uploads:</strong> All captured photos, videos, and audio recordings are stored locally on your device unless you configure email notifications or personal Google Drive auto-upload. Amber Design Studio does not upload, view, store, or share your captured media on our servers or with any third parties.</li>
-                    </ul>
+            <!-- Page Header -->
+            <div class="mb-12 border-b border-slate-800 pb-8">
+                <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-semibold uppercase tracking-wider mb-4">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>Legal &amp; Privacy</span>
                 </div>
-
-                <!-- Card B: Location -->
-                <div class="gotyou-card">
-                    <div class="gotyou-card-header">
-                        <span class="gotyou-badge" aria-hidden="true">
-                            <svg viewBox="0 0 24 24">
-                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
-                                <circle cx="12" cy="10" r="3"/>
-                            </svg>
-                        </span>
-                        <h3 class="gotyou-card-title">Background Location &amp; Street Address Lookup</h3>
-                    </div>
-                    <ul>
-                        <li><strong>When Location is Accessed:</strong> If you enable <strong>GPS Location &amp; Address</strong> inside GotYou's settings, the app accesses your device's location (including in the background) strictly at the moment a security capture is triggered.</li>
-                        <li><strong>Coordinates &amp; Street Address Conversion:</strong> GotYou may convert raw GPS coordinates into a human-readable street address using Android's built-in Geocoder / Google location services. Coordinates, map links, and street addresses are saved locally alongside the captured media and attached to your alert emails if email notifications are active. Your location data is never sent to Amber Design Studio servers or shared with third parties.</li>
-                    </ul>
-                </div>
-
-                <!-- Card C: Email & Drive -->
-                <div class="gotyou-card">
-                    <div class="gotyou-card-header">
-                        <span class="gotyou-badge" aria-hidden="true">
-                            <svg viewBox="0 0 24 24">
-                                <rect width="20" height="16" x="2" y="4" rx="2"/>
-                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-                            </svg>
-                        </span>
-                        <h3 class="gotyou-card-title">Email Notifications &amp; Google Drive Uploads (Google Auth Platform API)</h3>
-                    </div>
-                    <ul>
-                        <li><strong>No Credentials Collected:</strong> When you enable email notifications or uploading to Google Drive, GotYou <strong>does not collect, store, or see any of your account credentials</strong> (such as your Google password). Authentication and authorization operate directly through the <strong>Google Auth Platform API</strong>.</li>
-                        <li><strong>Nothing Sent to Us or Third-Party Apps:</strong> None of your credentials, authorization data, or captured alerts/uploads are sent to Amber Design Studio servers or to any third-party app. Email notifications are sent directly from your authorized Google account to your chosen recipient address, and Google Drive uploads go directly to your own Google Drive account.</li>
-                        <li><strong>Limited Scope &amp; Revocation:</strong> GotYou only requests the specific permissions needed for email notifications and Google Drive uploads, and cannot read, modify, or delete unrelated emails or access your contacts. You can revoke GotYou's access at any time through your Google Account security settings (<a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>).</li>
-                    </ul>
-                </div>
-
-                <!-- Card D: Analytics & Ads -->
-                <div class="gotyou-card">
-                    <div class="gotyou-card-header">
-                        <span class="gotyou-badge" aria-hidden="true">
-                            <svg viewBox="0 0 24 24">
-                                <line x1="18" x2="18" y1="20" y2="10"/>
-                                <line x1="12" x2="12" y1="20" y2="4"/>
-                                <line x1="6" x2="6" y1="20" y2="14"/>
-                            </svg>
-                        </span>
-                        <h3 class="gotyou-card-title">Analytics, Crash Reporting, and Ads in GotYou</h3>
-                    </div>
-                    <ul>
-                        <li><strong>Diagnostics:</strong> GotYou may use <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> to collect anonymized usage events (such as screens viewed, alert triggers, or Pro upgrades), crash logs, device model, OS/app version, approximate region, and a random app-instance ID to improve app stability. Captured photos, videos, audio, precise location coordinates, and your email address are <strong>never</strong> included in analytics or crash reports. You can opt out of analytics and crash reporting in GotYou's in-app settings.</li>
-                        <li><strong>Advertising:</strong> The free version of GotYou displays ads via <strong>Google AdMob</strong> (with consent managed via the Google UMP SDK where required). Captured photos, videos, audio, location data, and email addresses are never shared with AdMob. Purchasing the Pro upgrade removes all ads.</li>
-                    </ul>
-                </div>
-
-                <!-- Card E: Device Admin & Permissions -->
-                <div class="gotyou-card">
-                    <div class="gotyou-card-header">
-                        <span class="gotyou-badge" aria-hidden="true">
-                            <svg viewBox="0 0 24 24">
-                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                            </svg>
-                        </span>
-                        <h3 class="gotyou-card-title">Device Administrator &amp; Special System Permissions</h3>
-                    </div>
-                    <p>To monitor failed unlock attempts, detect phone pickup movement, and operate reliably in the background, GotYou requires sensitive Android permissions (such as Device Administrator, Camera, Microphone, Location, Motion/Sensors, and Foreground Service with an ongoing notification). These permissions are used exclusively for the app's anti-theft features and can be revoked at any time in your Android system settings (note that Device Administrator must be deactivated before uninstalling the app).</p>
-                </div>
-
-                <!-- Card F: Security Event Logs -->
-                <div class="gotyou-card">
-                    <div class="gotyou-card-header">
-                        <span class="gotyou-badge" aria-hidden="true">
-                            <svg viewBox="0 0 24 24">
-                                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
-                            </svg>
-                        </span>
-                        <h3 class="gotyou-card-title">Device Access &amp; Security Event Logs</h3>
-                    </div>
-                    <p>To power its anti-theft detection, GotYou monitors device access patterns locally on your device—such as failed screen unlock attempts, event timestamps, device motion/handling triggers (if enabled), and security alert logs. This event information remains stored locally on your device and is never transmitted to Amber Design Studio.</p>
-                </div>
-
-                <!-- Card G: No Access to Personal Files -->
-                <div class="gotyou-card">
-                    <div class="gotyou-card-header">
-                        <span class="gotyou-badge" aria-hidden="true">
-                            <svg viewBox="0 0 24 24">
-                                <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
-                                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
-                            </svg>
-                        </span>
-                        <h3 class="gotyou-card-title">No Access to Your Personal Files or Other Apps</h3>
-                    </div>
-                    <p>GotYou never reads, scans, or accesses your personal photo gallery, documents, messages, or data from other applications on your device. Camera, microphone, and storage access are strictly restricted to security captures created by GotYou itself.</p>
-                </div>
-
-                <!-- Card H: Data Retention & Deletion -->
-                <div class="gotyou-card">
-                    <div class="gotyou-card-header">
-                        <span class="gotyou-badge" aria-hidden="true">
-                            <svg viewBox="0 0 24 24">
-                                <path d="M3 6h18"/>
-                                <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/>
-                                <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/>
-                            </svg>
-                        </span>
-                        <h3 class="gotyou-card-title">Data Retention &amp; Your Deletion Controls</h3>
-                    </div>
-                    <p>Amber Design Studio does not retain copies of your captures or event logs on any server. Your captured photos, videos, audio recordings, location tags, and event logs remain solely on your device until you choose to delete them—either by deleting individual entries in GotYou's in-app gallery, using the in-app delete-all option, or uninstalling the application (which removes all locally stored app data).</p>
-                </div>
+                <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">
+                    Privacy Policy for Amber Design Studio
+                </h1>
+                <p class="mt-4 text-slate-400 text-sm sm:text-base">
+                    <strong class="text-slate-200">Studio:</strong> Amber Design Studio &nbsp;|&nbsp;
+                    <strong class="text-slate-200">Effective Date:</strong> December 14, 2026
+                </p>
             </div>
-        </section>
 
-        <section>
-            <h2>9. Changes to This Privacy Policy</h2>
-            <p>We may update our Privacy Policy from time to time to reflect changes in our apps or legal requirements. We will notify you of any changes by posting the new Privacy Policy on this page and updating the effective date. You are advised to review this Policy periodically.</p>
-        </section>
+            <!-- Policy Content -->
+            <div class="space-y-12 text-slate-300 leading-relaxed">
 
-        <section class="contact-box">
-            <h2>10. Contact Us</h2>
-            <p>If you have any questions about this Privacy Policy, our data practices, or our products, you may contact us:</p>
-            <p><strong>Company/Studio Name:</strong> Amber Design Studio</p>
-            <p><strong>Email:</strong> <a href="mailto:curatedartworks@gmail.com">curatedartworks@gmail.com</a></p>
-        </section>
+                <!-- 1. Introduction -->
+                <section id="introduction" class="scroll-mt-28">
+                    <h2 class="text-2xl font-bold text-white mb-4">1. Introduction</h2>
+                    <p class="mb-4">
+                        This Privacy Policy describes how Amber Design Studio ("we," "us," or "our") handles user data across all applications and products we develop, including our Wear OS watch faces created with Watch Face Studio (e.g., "Legacy Classic Watch Face", "The Stellar Horizon Watch Face"), our Wear OS weather and air-quality companion applications, our security applications (e.g., "GotYou"), and our games (e.g., "Smash Blocks").
+                    </p>
+                    <p>
+                        At Amber Design Studio, we deeply value our users' privacy. We do not operate proprietary backend servers to harvest personal profiles or maintain traditional user accounts. However, some of our applications rely on trusted third-party SDKs, advertising networks (such as Google AdMob), cloud database services (such as Google Firebase), and payment processors to provide core features, global leaderboards, advertisements, and in-app purchases.
+                    </p>
+                </section>
 
-        <footer>
-            <p>&copy; 2026 Amber Design Studio. All rights reserved.</p>
-        </footer>
-    </div>
+                <!-- 2. Data Handling and Processing -->
+                <section id="data-handling" class="scroll-mt-28">
+                    <h2 class="text-2xl font-bold text-white mb-4">2. Data Handling and Processing</h2>
 
+                    <div class="space-y-6">
+                        <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6">
+                            <h3 class="text-lg font-semibold text-white mb-2">Personally Identifiable Information (PII)</h3>
+                            <p class="text-slate-300 text-sm sm:text-base">
+                                We do not require account registration or collect names, email addresses, phone numbers, or account credentials on our own servers—except for optional player display names or initials you choose to enter for <em>Smash Blocks</em> leaderboards (stored via Google Firebase), and user-configured alert recipients handled locally or via Google's Auth Platform API in <em>GotYou</em> (see Section 8).
+                            </p>
+                        </div>
+
+                        <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6">
+                            <h3 class="text-lg font-semibold text-white mb-2">Location, Health Complications, and Sensor Data</h3>
+                            <p class="text-slate-300 text-sm sm:text-base mb-3">
+                                Some of our Wear OS watch faces and companion applications access your device's approximate or precise location and sensor data (such as compass or gyroscope) to provide real-time weather updates, air quality/pollution indexes, or orientation metrics. This data is processed ephemerally (locally on your device), synced locally between your phone and Wear OS watch, or transmitted directly to trusted third-party weather/pollution APIs to fetch current conditions. We do not track, store, or share your location history on our own servers.
+                            </p>
+                            <p class="text-slate-300 text-sm sm:text-base">
+                                Where our Watch Face Studio watch faces display on-device fitness or wellness complications (such as step count or heart rate), that data is read strictly on-device from Wear OS system providers for display purposes only and is never collected, logged, or transmitted off your watch.
+                            </p>
+                        </div>
+
+                        <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6">
+                            <h3 class="text-lg font-semibold text-white mb-2">Local Storage &amp; Game Leaderboards</h3>
+                            <p class="text-slate-300 text-sm sm:text-base">
+                                Settings, preferences, and offline game progress are stored locally on your device and are not transmitted to us, with the exception of high scores (and any optional player display name or initials you enter) achieved in <em>Smash Blocks</em>, which are transmitted to Google Firebase to display our global top 10 player leaderboards.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 3. Third-Party Services, Advertising, and In-App Purchases -->
+                <section id="third-party" class="scroll-mt-28">
+                    <h2 class="text-2xl font-bold text-white mb-4">3. Third-Party Services, Advertising, and In-App Purchases</h2>
+                    <p class="mb-6">
+                        To support our development and provide app features, our applications integrate third-party software development kits (SDKs), APIs, and services. These third parties may collect and process data in accordance with their own privacy policies.
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6">
+                            <h3 class="text-lg font-semibold text-white mb-2">A. Third-Party Data SDKs, Weather APIs, and Firebase</h3>
+                            <p class="text-slate-300 text-sm sm:text-base mb-3">
+                                Our utility and Wear OS companion applications integrate external APIs and SDKs to retrieve live weather, air quality/pollution, and celestial data. Data sent to these providers is limited to what is necessary to fulfill the request (such as approximate localized coordinates) and is handled ephemerally.
+                            </p>
+                            <p class="text-slate-300 text-sm sm:text-base">
+                                Our games and apps may also use Google Firebase (such as Firebase Realtime Database or Firestore for <em>Smash Blocks</em> leaderboards, Firebase Analytics, and Firebase Crashlytics) to store leaderboard scores and diagnose crashes using app-instance identifiers and device diagnostics.
+                            </p>
+                        </div>
+
+                        <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6">
+                            <h3 class="text-lg font-semibold text-white mb-2">B. Advertising Networks and Consent (Google AdMob, UMP SDK &amp; Cookies)</h3>
+                            <p class="text-slate-300 text-sm sm:text-base mb-3">
+                                Some of our free applications and games (such as "Smash Blocks" and the free tier of "GotYou") display third-party advertisements via Google AdMob. These advertising partners may collect and use device identifiers (such as the Android Advertising ID), cookies or similar technologies, and IP addresses to serve ads, limit ad frequency, and measure ad performance.
+                            </p>
+                            <p class="text-slate-300 text-sm sm:text-base">
+                                In compliance with the GDPR and the Google EU User Consent Policy, our applications integrate the Google User Messaging Platform (UMP) SDK to obtain user consent in the European Economic Area (EEA) and other applicable regions regarding personalized advertising and data usage. You can review or update your ad choices in your app consent settings or via your Android device settings.
+                            </p>
+                        </div>
+
+                        <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6">
+                            <h3 class="text-lg font-semibold text-white mb-2">C. In-App Purchases and Billing</h3>
+                            <p class="text-slate-300 text-sm sm:text-base mb-4">
+                                Our applications and games may offer digital content, ad-free upgrades, or Pro features via in-app purchases. All financial transactions are processed by the Google Play Store Billing system. Amber Design Studio does not collect, access, or store your credit card numbers, billing addresses, or payment credentials. Google provides us with purchase confirmations and tokens to unlock digital entitlements.
+                            </p>
+                            <div class="pt-3 border-t border-slate-800 text-sm">
+                                <p class="font-semibold text-slate-200 mb-2">Third-Party Privacy Policies:</p>
+                                <ul class="list-disc list-inside space-y-1 text-indigo-400">
+                                    <li>
+                                        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="hover:underline">
+                                            Google Privacy &amp; Terms (Play Services &amp; AdMob)
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer" class="hover:underline">
+                                            Google Firebase Privacy and Security
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 4. Children's Privacy -->
+                <section id="childrens-privacy" class="scroll-mt-28">
+                    <h2 class="text-2xl font-bold text-white mb-4">4. Children's Privacy (18+ Age Restriction)</h2>
+                    <p>
+                        Our apps and services are intended for individuals who are 18 years of age or older (and align with our declared age rating in Google Play Console). Individuals under 18 must not use or access our apps. We do not knowingly collect, solicit, or process personal information from anyone under 18. If you are a parent or guardian and believe a minor has used our apps or submitted information, please contact us at <a href="mailto:curatedartworks@gmail.com" class="text-indigo-400 hover:underline">curatedartworks@gmail.com</a> so we can take appropriate action.
+                    </p>
+                </section>
+
+                <!-- 5. Your Privacy Rights -->
+                <section id="privacy-rights" class="scroll-mt-28">
+                    <h2 class="text-2xl font-bold text-white mb-4">5. Your Privacy Rights (GDPR &amp; CCPA)</h2>
+                    <p class="mb-4">
+                        Depending on your location (including the EEA or California), you may have rights to access, correct, or request deletion of data associated with you, or to object to or restrict certain processing.
+                    </p>
+                    <p>
+                        Because we do not maintain personal user accounts on our own servers, most data remains on your device or is handled by third-party providers such as Google AdMob and Firebase. You can reset or opt out of ad personalization in your Android device settings (for example, under <em>Settings &gt; Google &gt; Ads</em> or your device's privacy controls). To request deletion of a leaderboard entry or ask about your data rights, contact us at <a href="mailto:curatedartworks@gmail.com" class="text-indigo-400 hover:underline">curatedartworks@gmail.com</a>.
+                    </p>
+                </section>
+
+                <!-- 6. Application Permissions & South Korea -->
+                <section id="permissions" class="scroll-mt-28">
+                    <h2 class="text-2xl font-bold text-white mb-4">6. Application Permissions</h2>
+                    <p class="mb-6">
+                        Our applications request permissions needed for their features (such as network access for weather data or approximate location for local climate and air-quality updates). Permissions are requested at runtime when needed, and you can revoke them anytime in your Android or Wear OS settings, though some features may stop working.
+                    </p>
+
+                    <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-4">
+                        <h3 class="text-lg font-semibold text-white">Special Provisions for Users in the Republic of Korea</h3>
+                        <div>
+                            <h4 class="font-semibold text-slate-200 text-sm uppercase tracking-wide mb-1">Location-Based Services</h4>
+                            <p class="text-slate-300 text-sm sm:text-base">
+                                Our applications may provide location-based services (such as real-time weather, air quality, and environment updates) in accordance with the Act on the Protection and Use of Location Information.
+                            </p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-slate-200 text-sm uppercase tracking-wide mb-1">Data Processing</h4>
+                            <p class="text-slate-300 text-sm sm:text-base">
+                                We do not store or transmit your location history. Location data is processed locally or sent ephemerally to third-party data providers to fetch current conditions.
+                            </p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-slate-200 text-sm uppercase tracking-wide mb-1">Contact for Location Information &amp; Support</h4>
+                            <p class="text-slate-300 text-sm sm:text-base">
+                                For inquiries, support, or complaints regarding location-based services in South Korea, contact Amber Design Studio at <a href="mailto:curatedartworks@gmail.com" class="text-indigo-400 hover:underline">curatedartworks@gmail.com</a>.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 7. Disclaimers and Limitation of Liability -->
+                <section id="disclaimers" class="scroll-mt-28">
+                    <h2 class="text-2xl font-bold text-white mb-4">7. Disclaimers and Limitation of Liability</h2>
+                    <p class="mb-3">
+                        To the fullest extent permitted by applicable law, Amber Design Studio, its creators, and developers are not liable for direct, indirect, incidental, consequential, special, or exemplary damages, losses, or expenses arising from:
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 mb-4 text-slate-300 text-sm sm:text-base">
+                        <li>Use, inability to use, or reliance on our applications, watch faces, or games.</li>
+                        <li>Inaccuracies, delays, disruptions, or outages in third-party APIs or SDKs (including weather, air quality/pollution, or sensor data).</li>
+                        <li>Data practices, ad delivery issues, or service interruptions by third-party ad networks or payment processors.</li>
+                    </ul>
+                    <p class="text-sm sm:text-base">
+                        Our applications and related services are provided on an "as-is" and "as-available" basis without warranties of any kind, express or implied.
+                    </p>
+                </section>
+
+                <!-- 8. Special Provisions for GotYou -->
+                <section id="gotyou" class="scroll-mt-28">
+                    <h2 class="text-2xl font-bold text-white mb-4">8. Special Provisions for GotYou (Anti-Theft &amp; Security App)</h2>
+                    <p class="mb-6">
+                        In addition to the general terms above, these specific practices apply to our security application, <strong>GotYou</strong>:
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6">
+                            <h3 class="text-lg font-semibold text-white mb-2">Camera and Microphone Access (No Biometric Processing)</h3>
+                            <ul class="list-disc list-inside space-y-2 text-sm sm:text-base text-slate-300">
+                                <li><strong class="text-white">How Data is Captured:</strong> Depending on the features you enable, GotYou uses the front camera to take photos (on wrong PIN/pattern attempts or locked face-down movement/pickup triggers), uses the microphone to record surrounding audio on wrong unlock attempts, and/or records video with audio when a security trigger fires.</li>
+                                <li><strong class="text-white">No Facial Recognition or Biometric Data:</strong> Although photos or videos may show a person near the device, GotYou does not perform facial recognition, generate biometric templates, or analyze facial features. Files are saved as standard photo, video, or audio files for your review.</li>
+                                <li><strong class="text-white">Local Storage &amp; Zero Server Uploads:</strong> Captures remain stored locally on your device unless you enable email notifications or personal Google Drive auto-upload. Amber Design Studio does not upload, view, store, or share your captured media on our servers or with third parties.</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6">
+                            <h3 class="text-lg font-semibold text-white mb-2">Background Location &amp; Street Address Lookup</h3>
+                            <ul class="list-disc list-inside space-y-2 text-sm sm:text-base text-slate-300">
+                                <li><strong class="text-white">When Location is Accessed:</strong> If you enable GPS Location &amp; Address in GotYou's settings, the app checks device location (including in the background) when a security capture is triggered.</li>
+                                <li><strong class="text-white">Coordinates &amp; Street Address Conversion:</strong> GotYou may convert coordinates into a street address using Android's Geocoder / Google location services. Coordinates, map links, and addresses are stored locally with the capture and attached to alert emails if email alerts are active. They are not sent to Amber Design Studio servers or shared with third parties.</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6">
+                            <h3 class="text-lg font-semibold text-white mb-2">Email Notifications &amp; Google Drive Uploads (Google Auth Platform API)</h3>
+                            <ul class="list-disc list-inside space-y-2 text-sm sm:text-base text-slate-300">
+                                <li><strong class="text-white">No Credentials Collected:</strong> When you enable email alerts or Google Drive uploads, GotYou does not collect, store, or view your Google password or account credentials. Sign-in and authorization use the Google Auth Platform API.</li>
+                                <li><strong class="text-white">Direct Delivery:</strong> Credentials, tokens, and captured alerts/uploads are not sent to Amber Design Studio servers or other third-party apps. Emails send from your authorized Google account to your selected recipient, and Drive uploads go directly to your Google Drive.</li>
+                                <li><strong class="text-white">Limited Scope &amp; Revocation:</strong> GotYou requests only the permissions required for sending alerts and uploading captures, and does not read, modify, or delete unrelated emails or access your contacts. You can revoke access anytime at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:underline">myaccount.google.com/permissions</a>.</li>
+                                <li><strong class="text-white">Google API Services Limited Use:</strong> GotYou's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:underline">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6">
+                            <h3 class="text-lg font-semibold text-white mb-2">Analytics, Crash Reporting, and Ads in GotYou</h3>
+                            <ul class="list-disc list-inside space-y-2 text-sm sm:text-base text-slate-300">
+                                <li><strong class="text-white">Diagnostics:</strong> GotYou may use Firebase Analytics and Firebase Crashlytics to collect event telemetry (such as screens viewed, alert triggers, or Pro upgrades), crash logs, device model, OS/app version, approximate region, and an app-instance ID to improve stability. Captured photos, videos, audio, precise location coordinates, and your email address are excluded from analytics and crash reports. You can opt out of analytics and crash reporting in GotYou's settings.</li>
+                                <li><strong class="text-white">Advertising:</strong> The free version of GotYou displays ads via Google AdMob (with consent managed via the Google UMP SDK where required). Captured media, location data, and email addresses are not shared with AdMob. Upgrading to Pro removes ads.</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6">
+                            <h3 class="text-lg font-semibold text-white mb-2">Device Administrator &amp; Special System Permissions</h3>
+                            <p class="text-sm sm:text-base text-slate-300">
+                                To detect failed unlock attempts, sense device movement/pickup, and run reliably in the background, GotYou uses permissions such as Device Administrator, Camera, Microphone, Location, Motion/Sensors, and a Foreground Service with a visible notification. These permissions are used solely for anti-theft features and can be revoked in Android settings (note that Device Administrator must be deactivated before uninstalling GotYou).
+                            </p>
+                        </div>
+
+                        <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6">
+                            <h3 class="text-lg font-semibold text-white mb-2">Device Access &amp; Security Event Logs</h3>
+                            <p class="text-sm sm:text-base text-slate-300">
+                                GotYou monitors security events locally—such as failed unlock attempts, timestamps, motion/handling triggers (when enabled), and alert logs. These logs stay on your device and are not sent to Amber Design Studio.
+                            </p>
+                        </div>
+
+                        <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6">
+                            <h3 class="text-lg font-semibold text-white mb-2">No Access to Your Personal Files or Other Apps</h3>
+                            <p class="text-sm sm:text-base text-slate-300">
+                                GotYou does not read, scan, or access your personal photo gallery, documents, messages, or other apps' data. Camera, microphone, and storage access are limited to security captures created by GotYou.
+                            </p>
+                        </div>
+
+                        <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6">
+                            <h3 class="text-lg font-semibold text-white mb-2">Data Retention &amp; Your Deletion Controls</h3>
+                            <p class="text-sm sm:text-base text-slate-300">
+                                Amber Design Studio does not keep copies of your captures or event logs on servers. Captures, location tags, and logs stay on your device until you delete individual items in GotYou's gallery, use the delete-all option, or uninstall the app (which removes local app data).
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 9. Changes to This Privacy Policy -->
+                <section id="changes" class="scroll-mt-28">
+                    <h2 class="text-2xl font-bold text-white mb-4">9. Changes to This Privacy Policy</h2>
+                    <p>
+                        We may update this Privacy Policy periodically to reflect changes in our apps or legal requirements. Updates take effect when posted on this page with a revised effective date.
+                    </p>
+                </section>
+
+                <!-- 10. Contact Us -->
+                <section id="contact-info" class="scroll-mt-28 bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8">
+                    <h2 class="text-2xl font-bold text-white mb-4">10. Contact Us</h2>
+                    <p class="mb-4 text-slate-300">
+                        For questions about this Privacy Policy, our data practices, or our products, contact us:
+                    </p>
+                    <div class="space-y-1 text-sm sm:text-base">
+                        <p><strong class="text-white">Company/Studio Name:</strong> Amber Design Studio</p>
+                        <p><strong class="text-white">Email:</strong> <a href="mailto:curatedartworks@gmail.com" class="text-indigo-400 hover:underline">curatedartworks@gmail.com</a></p>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Placeholder -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Component Loader Script -->
+    <script>
+        async function loadComponent(id, file) {
+            try {
+                const response = await fetch(file);
+                if (response.ok) {
+                    const html = await response.text();
+                    document.getElementById(id).innerHTML = html;
+                } else {
+                    console.error(`Failed to load ${file}`);
+                }
+            } catch (error) {
+                console.error(`Error loading ${file}:`, error);
+            }
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+            loadComponent("header-placeholder", "components/header.html");
+            loadComponent("footer-placeholder", "components/footer.html");
+        });
+    </script>
 </body>
 </html>
