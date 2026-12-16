@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Διαγραφή Λογαριασμού &amp; Δεδομένων — GotYouApp</title>
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --card: #ffffff;
+      --text: #181a1f;
+      --muted: #555b66;
+      --accent: #1a73e8;
+      --border: #e2e6ec;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px 24px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.65rem;
+      line-height: 1.3;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.2rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    ol, ul {
+      padding-left: 22px;
+      margin: 8px 0 16px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    .box {
+      background: #f1f6fe;
+      border-left: 4px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 6px;
+      margin: 18px 0;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Διαγραφή Λογαριασμού και Δεδομένων — GotYou</h1>
+    <div class="meta">
+      <strong>Εφαρμογή:</strong> GotYou &nbsp;|&nbsp;
+      <strong>Προγραμματιστής:</strong>  Amber Design Studio &nbsp;|&nbsp;
+      <strong>Τελευταία ενημέρωση:</strong> [ΗΜΕΡΟΜΗΝΙΑ]
+    </div>
+
+    <div class="box">
+      Η εφαρμογή <strong>GotYouApp</strong> δεν διατηρεί δικούς της κεντρικούς διακομιστές (servers) ή βάση δεδομένων χρηστών. Η σύνδεση γίνεται μέσω <strong>Google OAuth</strong> και οποιαδήποτε αποστολή δεδομένων (όπως φωτογραφιών ή τοποθεσίας, εφόσον ενεργοποιηθεί από τον χρήστη) κατευθύνεται απευθείας στο <strong>Google Drive</strong> ή στο <strong>email</strong> του ίδιου του χρήστη.
+    </div>
+
+    <h2>Βήματα αποσύνδεσης και αφαίρεσης πρόσβασης</h2>
+    <ol>
+      <li>
+        <strong>Αποσύνδεση εντός της εφαρμογής:</strong> Ανοίξτε το <strong>GotYouApp</strong>, μεταβείτε στις ρυθμίσεις λογαριασμού/σύνδεσης και αποσυνδέστε τον λογαριασμό σας (ή διαγράψτε τυχόν τοπικά αποθηκευμένα δεδομένα/αρχεία μέσα από την εφαρμογή).
+      </li>
+      <li>
+        <strong>Ανάκληση δικαιωμάτων Google OAuth:</strong> Μεταβείτε στις Ρυθμίσεις του λογαριασμού σας Google (<em>Δεδομένα και απόρρητο &gt; Εφαρμογές και υπηρεσίες τρίτων</em> ή <code>myaccount.google.com/permissions</code>), επιλέξτε το <strong>GotYouApp</strong> και πατήστε για κατάργηση της πρόσβασης.
+      </li>
+      <li>
+        <strong>Διαγραφή αρχείων από Google Drive / Email:</strong> Εάν είχατε επιλέξει να αποστέλλονται αρχεία (π.χ. φωτογραφίες ή στοιχεία τοποθεσίας) στο Google Drive ή στο email σας, διαγράψτε τα χειροκίνητα από τον λογαριασμό σας στο Google Drive ή από τα εισερχόμενα/απεσταλμένα email σας.
+      </li>
+      <li>
+        <strong>Απεγκατάσταση εφαρμογής:</strong> Απεγκαταστήστε το <strong>GotYouApp</strong> από τη συσκευή σας για να αφαιρεθούν τα τοπικά αρχεία της εφαρμογής.
+      </li>
+    </ol>
+
+    <h2>Τι διαγράφεται και τι παραμένει</h2>
+    <ul>
+      <li>
+        <strong>Διαγράφονται / διακόπτονται:</strong> Η πρόσβαση του Google OAuth token/λογαριασμού μόλις ανακληθεί, τα τοπικά δεδομένα της εφαρμογής κατά την αποσύνδεση ή απεγκατάσταση, καθώς και όποια αρχεία/email διαγράψετε εσείς από το Google Drive ή το email σας.
+      </li>
+      <li>
+        <strong>Τι δεν αποθηκεύεται από εμάς:</strong> Το <strong>GotYouApp</strong> δεν αποθηκεύει τα δεδομένα σας σε δικούς μας διακομιστές, επομένως δεν υφίσταται επιπλέον περίοδος διατήρησης σε σύστημα του προγραμματιστή.
+      </li>
+    </ul>
+
+    <h2>Επικοινωνία για βοήθεια ή αίτημα διαγραφής</h2>
+    <p>
+      Αν χρειάζεστε βοήθεια με τη διαγραφή πρόσβασης ή θέλετε να υποβάλετε σχετικό αίτημα για το <strong>GotYouApp</strong>, μπορείτε να επικοινωνήσετε στο:
+      <a href="mailto:[EMAIL ΕΠΙΚΟΙΝΩΝΙΑΣ]">[EMAIL ΕΠΙΚΟΙΝΩΝΙΑΣ]</a>.
+    </p>
+
+    <footer>
+      Δείτε επίσης την <a href="./privacy-policy.html">Πολιτική Απορρήτου</a>.
+    </footer>
+  </main>
+</body>
+</html>
